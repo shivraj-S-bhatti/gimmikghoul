@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>When does a setup survive? · Gimmikghoul</title>
+<style>
+@page{size:letter;margin:0}
+*{box-sizing:border-box}
+body{margin:0;background:#dce6fc;color:#102450;font:11.4pt/1.44 Arial,sans-serif;-webkit-print-color-adjust:exact}
+article{background:white;position:relative;width:8.5in;min-height:11in;margin:0 auto;padding:.63in .72in .72in;break-after:page}
+article:last-child{break-after:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;color:#244fb8;font:700 9pt Menlo,monospace;letter-spacing:1px}
+header{border-bottom:3px solid #2854c3;padding-bottom:12px}
+footer{position:absolute;bottom:.4in;left:.72in;right:.72in;border-top:1px solid #c2d2ef;padding-top:12px;font-size:8pt}
+h1{font-size:29pt;line-height:1.06;letter-spacing:-1.4px;margin:24px 0 14px}
+h2{font-size:15pt;letter-spacing:-.45px;margin:21px 0 5px}
+p{margin:5px 0 11px}
+.lede{font-size:14pt;line-height:1.36;color:#214aa6}
+figure{background:#eff4ff;margin:15px 0;padding:14px 17px;border-left:4px solid #ffca38}
+table{width:100%;border-collapse:collapse;font-size:11pt;margin:13px 0}
+th,td{text-align:left;padding:8px;border-bottom:1px solid #d1ddf5}
+th{background:#214fba;color:white}
+td:last-child{font-weight:bold}
+small{display:block;color:#52617e;font-size:10pt}
+code,pre{font:10pt/1.5 Menlo,monospace}
+pre{background:#102450;color:white;padding:12px 16px}
+a{color:#1c47ac}
+img{width:72px;float:right;margin:18px 0 0 12px}
+article+article{font:11pt/1.36 Arial,sans-serif}article+article h2{margin-top:14px}article+article h1{margin:18px 0 10px}article+article figure{margin:10px 0;padding:10px 15px}pre{margin:10px 0;padding:9px 14px}</style>
+<article>
+<header><span>GIMMIKGHOUL / TURN LAB</span><span>METHODS PAPER · 17 DEC 2026</span></header>
+<img src="../assets/scientist.png" alt="">
+<h1>When does a setup survive?</h1>
+<p class="lede">Mega Raichu X can keep Sneasler awake. Whether Sneasler gets to use Swords Dance depends on what Incineroar does.</p>
+<h2>One plan, two different ways to fail</h2>
+<p>Raichu and Sneasler face Venusaur and Incineroar in a Pokémon Champions Regulation M-C doubles battle. Raichu targets Incineroar with Volt Tackle. Sneasler selects Swords Dance. Venusaur targets Sneasler with Sleep Powder. We vary Raichu’s Mega Evolution and Incineroar’s response.</p>
+<p>Count a success if Sneasler ends turn one alive, awake and at a higher Attack stage than immediately after entry. Intimidate starts it at −1. Swords Dance takes it to +1. A sleeping Sneasler at +1 fails this test.</p>
+<table>
+<tr><th>Incineroar’s action</th><th>Base Raichu</th><th>Mega Raichu X</th><th>Extra successes</th></tr>
+<tr><td>Protect</td><td>15 / 64</td><td>64 / 64</td><td>49</td></tr>
+<tr><td>Fake Out into Sneasler</td><td>0 / 64</td><td>0 / 64</td><td>0</td></tr>
+</table>
+<small>Each cell reuses the same 64 starting seeds. Counts measure the setup goal for fixed commands. Match outcomes and opponent choice frequencies remain unknown.</small>
+<h2>Read the turn that changes the answer</h2>
+<p>With Protect, Sneasler used Swords Dance in both versions of trial 1. With base Raichu, Sleep Powder then put Sneasler to sleep. With Mega Raichu X, Electric Surge started Electric Terrain. Sneasler consumed Electric Seed and stayed awake. With Fake Out, Incineroar flinched Sneasler before it could act in both versions.</p>
+<figure><b>Stop Fake Out at its source.</b> Keep Mega Evolution and have Raichu use Fake Out on Incineroar instead of Volt Tackle. Raichu moves first in this pairing. Incineroar flinched and Sneasler met the goal in 64 of 64 trials. The price was lower damage on Incineroar in trial 1. It finished at 184 HP instead of 102.</figure>
+<p>The practical question for the player is how much that missing damage matters next turn. Our measurement stops before it can answer that question.</p>
+<footer><span>POKÉMON CHAMPIONS · REGULATION M-C</span><span>01 / 02</span></footer>
+</article>
+<article>
+<header><span>GIMMIKGHOUL / TURN LAB</span><span>REPRODUCTION · VERSION 1</span></header>
+<h1>What the comparison measures</h1>
+<p class="lede">Hold the position fixed, record both commands, then look for the first event that explains a different outcome.</p>
+<h2>Paired trials</h2>
+<p>For a fixed opponent response r and seed i, let Y(a,r,i) equal 1 if the opening a meets the goal, and 0 otherwise. For openings A and B, count how many pairs only A passes (n<sub>A</sub>) and how many only B passes (n<sub>B</sub>). Pairs that agree cancel in the difference.</p>
+<figure><b>Difference in success rates</b> &nbsp; Δ(r) = (n<sub>A</sub> − n<sub>B</sub>) / 64<br>
+Protect gives (49 − 0) / 64 = 76.6 percentage points. Fake Out gives zero. The difference between those effects is 76.6 points for this sample.</figure>
+<p>Suppose Incineroar protects with probability p and otherwise uses Fake Out on Sneasler. Under this two-response assumption, the measured setup advantage of Mega Evolution with Volt Tackle is 0.766 × p. No replay data supplies p here. A single combined number would quietly assume how opponents play.</p>
+<h2>Check what a successful outcome conceals</h2>
+<p>In a second example Pelipper uses Wide Guard or Protect against Rock Slide and Heat Wave. Archaludon ends at full HP in 64 versus 3 trials. In those three Protect successes both spread attacks missed Archaludon. A full HP bar alone cannot establish which move protected it. The event log lets a reader check that distinction.</p>
+<h2>Reproduce the five comparisons</h2>
+<pre>npm ci &amp;&amp; npm run prepare:lab
+npm run lab:verify
+node harness/engine.mjs 5 &gt; reply.json</pre>
+<p>Use Node 22.18+ in the <a href="https://github.com/shivraj-S-bhatti/gimmikghoul">Gimmikghoul repository</a>. Cases 1 and 4 supply the table, 2 changes the reply, 5 tests the repair and 3 checks spread moves. The harness reads the first four big-endian 16-bit words of SHA-256 over <code>gg-v1/17/i</code>, replacing i with 0 through 63. Lines may consume random draws in a different order.</p>
+<small>Source · <a href="https://github.com/smogon/pokemon-showdown/tree/a833737d8408322c8b1e821dee16af07b1fd9234">Pokémon Showdown a833737d</a>, format <code>gen9championsvgc2026regmc</code>. Constructed examples. No pilot, live game, training run or human performance estimate. The engine scores the goal independently of any agent commentary.</small>
+<footer><span>GIMMIKGHOUL · METHODS AND LIMITS</span><span>02 / 02</span></footer>
+</article></html>

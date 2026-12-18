@@ -10,7 +10,10 @@
     "test": "node --test workbench/theory.test.mjs workbench/native-browser/*.test.mjs",
     "demo:jit": "node workbench/jit/build-jit.mjs",
     "theory": "node workbench/theory.mjs",
-    "visuals": "python3 -m http.server 4320 --bind 127.0.0.1"
+    "visuals": "python3 -m http.server 4320 --bind 127.0.0.1",
+    "prepare:lab": "node scripts/prepare.mjs --engine-only",
+    "lab": "node harness/server.mjs",
+    "lab:verify": "node --test harness/*.test.mjs && node harness/snapshots.mjs --check"
   },
   "dependencies": {
     "esbuild": "0.25.12",

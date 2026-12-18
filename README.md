@@ -10,6 +10,25 @@ The ambition is a shared reasoning canvas: people and agents build conditional p
 
 [Explore the visual direction](visuals/README.md) · [Research lineage](research/CITATION_TREE.md) · [Current technical walkthrough](workbench/jit/BLOG.md) · [Contribute an idea](CONTRIBUTING.md)
 
+## Turn Lab
+
+[Read the two-page paper](site/lab/whitepaper.pdf) · [Inspect the five experiments](harness/examples.mjs)
+
+Can Sneasler set up through Sleep Powder? Start with the turn where both lines used Swords Dance and only one stayed awake. Then try Incineroar’s Fake Out and Raichu’s reply.
+
+```sh
+npm ci
+npm run prepare:lab
+npm run lab
+```
+
+Open [Turn Lab](http://127.0.0.1:4336/lab/). Requires Node 22.18 or newer. The first build downloads a pinned Pokémon Showdown archive. The simulator then runs offline. The Pages version under `site/lab/` shows saved trials. Editing and client connections run locally.
+
+- Choose a matchup, then select either result to see the same starting seed on each side. Click a Pokémon to inspect the starting set. The turn log summarizes selected events. Expand the engine log for the underlying turn.
+- **Edit & run** creates a copy in this session. Paste six Showdown sets on each side with Champions points. Pick two leads and two reserves per side. Choose both sides’ moves for each line. Only the first turn of Regulation M-C is supported. Mid-turn replacement choices are unsupported. Each line scores the selected lead against one goal. No game win probability is estimated.
+- **Export** saves the input, paired counts and logs. Export before reloading. Run `node harness/engine.mjs - < experiment.json` to replay the file, or supply a case number from 1 to 5. Run `npm run lab:verify` to check the engine and client adapters and reproduce the saved examples. Maintainers can rebuild snapshots with `node harness/snapshots.mjs`.
+- **Chat** can copy a brief or call a local client. Sign in through your terminal with `codex login`, `claude auth login` or `opencode auth login`. Review context before sending. Your selected provider receives the input teams, results, selected trial, recent chat and your question and may charge for usage. OpenCode may retain chats locally. The CLI tool restrictions do not provide OS isolation. Stop the loopback server with Ctrl+C after use.
+
 ## Gimmikwatch: the Reg M-C meta as a market of plans
 
 **[Read the report](https://shivraj-s-bhatti.github.io/gimmikghoul/)** · [Explore the charts](https://shivraj-s-bhatti.github.io/gimmikghoul/explore.html) · [Thesis and math](https://shivraj-s-bhatti.github.io/gimmikghoul/thesis.html) · [Harness and data](https://shivraj-s-bhatti.github.io/gimmikghoul/data.html)
