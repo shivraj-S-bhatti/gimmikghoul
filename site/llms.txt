@@ -1,0 +1,17 @@
+# Gimmikghoul
+
+> Pokémon Champions doubles team workshop, historical team sheets and reproducible offline tools. The web comparison is local to the tab. The simulator covers single turns.
+
+## Build and compare
+
+- [Workshop](https://shivraj-s-bhatti.github.io/gimmikghoul/): paste a six, keep a favourite and save changes.
+- [Torterra teams](https://shivraj-s-bhatti.github.io/gimmikghoul/torterra.html): two M-C tournament examples and a separate M-D practice team.
+- [Player goals](https://shivraj-s-bhatti.github.io/gimmikghoul/paper.html): one-page hypothesis and proposed study.
+- [Methods](https://shivraj-s-bhatti.github.io/gimmikghoul/thesis.html#field): how field composition affects expected results.
+
+## Local tools
+
+- [Connect](https://shivraj-s-bhatti.github.io/gimmikghoul/agents.html): MCP and command-line access.
+- [Skill](https://shivraj-s-bhatti.github.io/gimmikghoul/SKILL.md)
+- [Repository guide](https://shivraj-s-bhatti.github.io/gimmikghoul/AGENTS.md)
+- [Data](https://shivraj-s-bhatti.github.io/gimmikghoul/data.html): anonymised 2026 M-C sheets and matches. These records do not establish current ladder usage.

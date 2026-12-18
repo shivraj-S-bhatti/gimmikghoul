@@ -6,7 +6,9 @@
 
 Gimmikghoul is a community experiment in agent-assisted Pokémon teambuilding. Bring an unusual core, a surprising interaction, or a team you cannot quite make work. Explore what enables it, which opponents matter, what it costs, and which alternative preserves the idea.
 
-The ambition is a shared reasoning canvas: people and agents build conditional plans, discover connections across mechanics and team reports, and choose the next useful question. A graph can show those relationships without reducing a team to one synergy score.
+[Open the team workshop](https://shivraj-s-bhatti.github.io/gimmikghoul/) · [One-page paper](site/gimmikghoul.pdf) · [Torterra teams](https://shivraj-s-bhatti.github.io/gimmikghoul/torterra.html) · [Local MCP and CLI](docs/AGENTS.md) · [Agent skill](.agents/skills/gimmikghoul/SKILL.md)
+
+Paste six Showdown sets, keep a favourite, compare edits and export the original and draft for an agent. The browser handles team differences, archived examples and a type chart. Use the local engine for legality and optional experiments. Run `npm ci && npm run prepare:lab`, then `node harness/tools.mjs` for the available commands. No hosted MCP server is required.
 
 [Explore the visual direction](visuals/README.md) · [Research lineage](research/CITATION_TREE.md) · [Current technical walkthrough](workbench/jit/BLOG.md) · [Contribute an idea](CONTRIBUTING.md)
 
@@ -37,7 +39,7 @@ Open [Turn Lab](http://127.0.0.1:4336/lab/). Requires Node 22.18 or newer. The f
 
 ## Gimmikwatch: the Reg M-C meta as a market of plans
 
-**[Read the report](https://shivraj-s-bhatti.github.io/gimmikghoul/)** · [Explore the charts](https://shivraj-s-bhatti.github.io/gimmikghoul/explore.html) · [Thesis and math](https://shivraj-s-bhatti.github.io/gimmikghoul/thesis.html) · [Harness and data](https://shivraj-s-bhatti.github.io/gimmikghoul/data.html)
+**[Read the report](https://shivraj-s-bhatti.github.io/gimmikghoul/report.html)** · [Explore the charts](https://shivraj-s-bhatti.github.io/gimmikghoul/explore.html) · [Thesis and math](https://shivraj-s-bhatti.github.io/gimmikghoul/thesis.html) · [Harness and data](https://shivraj-s-bhatti.github.io/gimmikghoul/data.html)
 
 Why the same six Pokémon went 15-2 and 0-8 at Nice Regionals (2027 season, October 2026), read through 3,004 anonymised open team sheets from Frankfurt, Louisville and Nice. Dictionary learning finds 16 plans players already name. Match records show which plans beat which, including rock-paper-scissors cycles. A plan's change in value between events splits exactly into per-opponent terms, which is how "why now" gets answered.
 

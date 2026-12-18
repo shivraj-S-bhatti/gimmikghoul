@@ -1,0 +1,1304 @@
+{
+  "input": {
+    "position": {
+      "team": "Typhlosion-Hisui @ Choice Specs\nAbility: Frisk\nEVs: 2 HP / 32 SpA / 32 Spe\nModest Nature\n- Eruption\n- Heat Wave\n- Shadow Ball\n- Overheat\n\nTsareena @ Choice Scarf\nAbility: Queenly Majesty\nEVs: 2 HP / 32 Atk / 32 Spe\nJolly Nature\n- Power Whip\n- Zen Headbutt\n- Low Sweep\n- Triple Axel\n\nArchaludon @ Leftovers\nAbility: Stamina\nEVs: 32 HP / 2 SpA / 32 SpD\nCalm Nature\n- Electro Shot\n- Dragon Pulse\n- Snarl\n- Protect\n\nPelipper @ Life Orb\nAbility: Drizzle\nEVs: 2 HP / 32 SpA / 32 Spe\nModest Nature\n- Weather Ball\n- Hurricane\n- Wide Guard\n- Protect\n\nGarchomp @ Lum Berry\nAbility: Rough Skin\nEVs: 2 HP / 32 Atk / 32 Spe\nJolly Nature\n- Earthquake\n- Rock Slide\n- Dragon Claw\n- Stomping Tantrum\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nEVs: 32 HP / 2 Atk / 32 SpD\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Parting Shot\n- Protect",
+      "opponent": "Basculegion @ Mystic Water\nAbility: Adaptability\nEVs: 2 HP / 32 Atk / 32 Spe\nAdamant Nature\n- Aqua Jet\n- Last Respects\n- Wave Crash\n- Protect\n\nGarchomp @ Lum Berry\nAbility: Rough Skin\nEVs: 2 HP / 32 Atk / 32 Spe\nJolly Nature\n- Earthquake\n- Rock Slide\n- Dragon Claw\n- Stomping Tantrum\n\nCharizard @ Charizardite Y\nAbility: Blaze\nEVs: 2 HP / 32 SpA / 32 Spe\nTimid Nature\n- Heat Wave\n- Solar Beam\n- Air Slash\n- Protect\n\nRillaboom @ Miracle Seed\nAbility: Grassy Surge\nEVs: 2 HP / 32 Atk / 32 Spe\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- U-turn\n\nVenusaur @ Focus Sash\nAbility: Chlorophyll\nEVs: 2 HP / 32 SpA / 32 Spe\nModest Nature\n- Sleep Powder\n- Leaf Storm\n- Sludge Bomb\n- Protect\n\nPelipper @ Life Orb\nAbility: Drizzle\nEVs: 2 HP / 32 SpA / 32 Spe\nModest Nature\n- Weather Ball\n- Hurricane\n- Wide Guard\n- Protect",
+      "us": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "them": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "plans": [
+      "move eruption, move lowsweep 2",
+      "move shadowball 1, move tripleaxel 2",
+      "switch 3, move tripleaxel 2",
+      "switch 4, move tripleaxel 2"
+    ],
+    "replies": [
+      "move aquajet 1, move rockslide",
+      "move wavecrash 1, move rockslide",
+      "move protect, move rockslide",
+      "move wavecrash 1, move stompingtantrum 1",
+      "move wavecrash 2, switch 3"
+    ],
+    "count": 48,
+    "seed": 17
+  },
+  "format": "gen9championsvgc2026regmd",
+  "revision": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "result": {
+    "id": "19dcb4205fdbef62ac897ba79913181bf8e9fbde9ec9df4c6bf561e1c3adf8ec",
+    "trialsPerCell": 48,
+    "scope": "One turn. Totals include both slots. Compare the same plan across replies. No match win rates.",
+    "cells": [
+      {
+        "plan": "move eruption, move lowsweep 2",
+        "reply": "move aquajet 1, move rockslide",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 0,
+              "full": 8,
+              "meanHPPercent": 51
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 65
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 3,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 48
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 3,
+              "full": 0,
+              "meanHPPercent": 26
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "move eruption, move lowsweep 2",
+        "reply": "move wavecrash 1, move rockslide",
+        "us": {
+          "losses": 48,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 48,
+              "full": 0,
+              "meanHPPercent": 0
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 58
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 23
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 28
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "move eruption, move lowsweep 2",
+        "reply": "move protect, move rockslide",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 0,
+              "full": 6,
+              "meanHPPercent": 49
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 64
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 26
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "move eruption, move lowsweep 2",
+        "reply": "move wavecrash 1, move stompingtantrum 1",
+        "us": {
+          "losses": 48,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 48,
+              "full": 0,
+              "meanHPPercent": 0
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 64
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 2,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 2,
+              "full": 0,
+              "meanHPPercent": 22
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 27
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "move eruption, move lowsweep 2",
+        "reply": "move wavecrash 2, switch 3",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 37
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 1,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 32
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Charizard",
+              "fainted": 1,
+              "full": 0,
+              "meanHPPercent": 24
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "move shadowball 1, move tripleaxel 2",
+        "reply": "move aquajet 1, move rockslide",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 0,
+              "full": 37,
+              "meanHPPercent": 87
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 64
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 82,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 47,
+              "full": 1,
+              "meanHPPercent": 2
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 35,
+              "full": 5,
+              "meanHPPercent": 18
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 35
+      },
+      {
+        "plan": "move shadowball 1, move tripleaxel 2",
+        "reply": "move wavecrash 1, move rockslide",
+        "us": {
+          "losses": 1,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 1,
+              "full": 37,
+              "meanHPPercent": 86
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 0,
+              "full": 1,
+              "meanHPPercent": 67
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 83,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 47,
+              "full": 0,
+              "meanHPPercent": 2
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 36,
+              "full": 6,
+              "meanHPPercent": 21
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 36
+      },
+      {
+        "plan": "move shadowball 1, move tripleaxel 2",
+        "reply": "move protect, move rockslide",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 0,
+              "full": 37,
+              "meanHPPercent": 87
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 64
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 35,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 35,
+              "full": 5,
+              "meanHPPercent": 18
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "move shadowball 1, move tripleaxel 2",
+        "reply": "move wavecrash 1, move stompingtantrum 1",
+        "us": {
+          "losses": 14,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 14,
+              "full": 34,
+              "meanHPPercent": 71
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 53
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 68,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 34,
+              "full": 0,
+              "meanHPPercent": 25
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 34,
+              "full": 2,
+              "meanHPPercent": 15
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 34
+      },
+      {
+        "plan": "move shadowball 1, move tripleaxel 2",
+        "reply": "move wavecrash 2, switch 3",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 48,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 48,
+              "full": 0,
+              "meanHPPercent": 0
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 2,
+              "meanHPPercent": 54
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "switch 3, move tripleaxel 2",
+        "reply": "move aquajet 1, move rockslide",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 64
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 37,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 35,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 35,
+              "full": 5,
+              "meanHPPercent": 18
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "switch 3, move tripleaxel 2",
+        "reply": "move wavecrash 1, move rockslide",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 0,
+              "full": 1,
+              "meanHPPercent": 67
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 70
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 36,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 89
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 36,
+              "full": 6,
+              "meanHPPercent": 21
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "switch 3, move tripleaxel 2",
+        "reply": "move protect, move rockslide",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 64
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 37,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 35,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 35,
+              "full": 5,
+              "meanHPPercent": 18
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "switch 3, move tripleaxel 2",
+        "reply": "move wavecrash 1, move stompingtantrum 1",
+        "us": {
+          "losses": 2,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 0,
+              "full": 2,
+              "meanHPPercent": 70
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 2,
+              "full": 0,
+              "meanHPPercent": 56
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 34,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 89
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 34,
+              "full": 2,
+              "meanHPPercent": 15
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "switch 3, move tripleaxel 2",
+        "reply": "move wavecrash 2, switch 3",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 39
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 85
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 2,
+              "meanHPPercent": 54
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "switch 4, move tripleaxel 2",
+        "reply": "move aquajet 1, move rockslide",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 64
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 37,
+              "meanHPPercent": 88
+            }
+          ]
+        },
+        "them": {
+          "losses": 35,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 35,
+              "full": 5,
+              "meanHPPercent": 18
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "switch 4, move tripleaxel 2",
+        "reply": "move wavecrash 1, move rockslide",
+        "us": {
+          "losses": 28,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 0,
+              "full": 1,
+              "meanHPPercent": 67
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 28,
+              "full": 0,
+              "meanHPPercent": 2
+            }
+          ]
+        },
+        "them": {
+          "losses": 36,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 80
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 36,
+              "full": 6,
+              "meanHPPercent": 21
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "switch 4, move tripleaxel 2",
+        "reply": "move protect, move rockslide",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 64
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 37,
+              "meanHPPercent": 88
+            }
+          ]
+        },
+        "them": {
+          "losses": 35,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 35,
+              "full": 5,
+              "meanHPPercent": 18
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "switch 4, move tripleaxel 2",
+        "reply": "move wavecrash 1, move stompingtantrum 1",
+        "us": {
+          "losses": 19,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 0,
+              "full": 2,
+              "meanHPPercent": 70
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 19,
+              "full": 0,
+              "meanHPPercent": 3
+            }
+          ]
+        },
+        "them": {
+          "losses": 34,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 78
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 34,
+              "full": 2,
+              "meanHPPercent": 15
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "switch 4, move tripleaxel 2",
+        "reply": "move wavecrash 2, switch 3",
+        "us": {
+          "losses": 1,
+          "members": [
+            {
+              "name": "Typhlosion-Hisui",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Tsareena",
+              "fainted": 1,
+              "full": 0,
+              "meanHPPercent": 9
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 77
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 2,
+              "meanHPPercent": 54
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 48,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      }
+    ]
+  }
+}

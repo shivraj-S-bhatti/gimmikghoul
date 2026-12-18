@@ -1,0 +1,894 @@
+{
+  "input": {
+    "position": {
+      "team": "Torterra @ White Herb\nAbility: Shell Armor\nEVs: 3 HP / 32 Atk / 2 SpD / 29 Spe\nAdamant Nature\n- Shell Smash\n- Rock Slide\n- Headlong Rush\n- Wide Guard\n\nRillaboom @ Miracle Seed\nAbility: Grassy Surge\nEVs: 2 HP / 32 Atk / 32 Spe\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- U-turn\n\nArchaludon @ Leftovers\nAbility: Stamina\nEVs: 32 HP / 2 SpA / 32 SpD\nCalm Nature\n- Electro Shot\n- Dragon Pulse\n- Snarl\n- Protect\n\nPelipper @ Life Orb\nAbility: Drizzle\nEVs: 2 HP / 32 SpA / 32 Spe\nModest Nature\n- Weather Ball\n- Hurricane\n- Wide Guard\n- Protect\n\nGarchomp @ Lum Berry\nAbility: Rough Skin\nEVs: 2 HP / 32 Atk / 32 Spe\nJolly Nature\n- Earthquake\n- Rock Slide\n- Dragon Claw\n- Stomping Tantrum\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nEVs: 32 HP / 2 Atk / 32 SpD\nCareful Nature\n- Fake Out\n- Flare Blitz\n- Parting Shot\n- Protect",
+      "opponent": "Basculegion @ Mystic Water\nAbility: Adaptability\nEVs: 2 HP / 32 Atk / 32 Spe\nAdamant Nature\n- Aqua Jet\n- Last Respects\n- Wave Crash\n- Protect\n\nGarchomp @ Lum Berry\nAbility: Rough Skin\nEVs: 2 HP / 32 Atk / 32 Spe\nJolly Nature\n- Earthquake\n- Rock Slide\n- Dragon Claw\n- Stomping Tantrum\n\nCharizard @ Charizardite Y\nAbility: Blaze\nEVs: 2 HP / 32 SpA / 32 Spe\nTimid Nature\n- Heat Wave\n- Solar Beam\n- Air Slash\n- Protect\n\nRillaboom @ Miracle Seed\nAbility: Grassy Surge\nEVs: 2 HP / 32 Atk / 32 Spe\nAdamant Nature\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- U-turn\n\nVenusaur @ Focus Sash\nAbility: Chlorophyll\nEVs: 2 HP / 32 SpA / 32 Spe\nModest Nature\n- Sleep Powder\n- Leaf Storm\n- Sludge Bomb\n- Protect\n\nPelipper @ Life Orb\nAbility: Drizzle\nEVs: 2 HP / 32 SpA / 32 Spe\nModest Nature\n- Weather Ball\n- Hurricane\n- Wide Guard\n- Protect",
+      "us": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "them": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "plans": [
+      "move shellsmash, move fakeout 2",
+      "move wideguard, move woodhammer 1",
+      "move shellsmash, move woodhammer 1",
+      "move headlongrush 2, move woodhammer 1"
+    ],
+    "replies": [
+      "move wavecrash 1, move rockslide",
+      "move wavecrash 1, move stompingtantrum 2",
+      "move protect, switch 3"
+    ],
+    "count": 32,
+    "seed": 17
+  },
+  "format": "gen9championsvgc2026regmd",
+  "revision": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "result": {
+    "id": "e7d8b2a9507240ab82261ab9e9aac00b03d0161b2cb7ca6282a040fdc3179954",
+    "trialsPerCell": 32,
+    "scope": "One turn. Totals include both slots. Compare the same plan across replies. No match win rates.",
+    "cells": [
+      {
+        "plan": "move shellsmash, move fakeout 2",
+        "reply": "move wavecrash 1, move rockslide",
+        "us": {
+          "losses": 12,
+          "members": [
+            {
+              "name": "Torterra",
+              "fainted": 12,
+              "full": 0,
+              "meanHPPercent": 7
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 94
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 78
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 90
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "move shellsmash, move fakeout 2",
+        "reply": "move wavecrash 1, move stompingtantrum 2",
+        "us": {
+          "losses": 17,
+          "members": [
+            {
+              "name": "Torterra",
+              "fainted": 17,
+              "full": 0,
+              "meanHPPercent": 5
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 94
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 78
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 91
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "move shellsmash, move fakeout 2",
+        "reply": "move protect, switch 3",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Torterra",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 79
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "move wideguard, move woodhammer 1",
+        "reply": "move wavecrash 1, move rockslide",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Torterra",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 69
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 32,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 32,
+              "full": 0,
+              "meanHPPercent": 0
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "move wideguard, move woodhammer 1",
+        "reply": "move wavecrash 1, move stompingtantrum 2",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Torterra",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 48
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 32,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 32,
+              "full": 0,
+              "meanHPPercent": 0
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "move wideguard, move woodhammer 1",
+        "reply": "move protect, switch 3",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Torterra",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "move shellsmash, move woodhammer 1",
+        "reply": "move wavecrash 1, move rockslide",
+        "us": {
+          "losses": 3,
+          "members": [
+            {
+              "name": "Torterra",
+              "fainted": 3,
+              "full": 2,
+              "meanHPPercent": 87
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 51
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 29,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 29,
+              "full": 0,
+              "meanHPPercent": 8
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "move shellsmash, move woodhammer 1",
+        "reply": "move wavecrash 1, move stompingtantrum 2",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Torterra",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 48
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 32,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 32,
+              "full": 0,
+              "meanHPPercent": 0
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "move shellsmash, move woodhammer 1",
+        "reply": "move protect, switch 3",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Torterra",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "move headlongrush 2, move woodhammer 1",
+        "reply": "move wavecrash 1, move rockslide",
+        "us": {
+          "losses": 3,
+          "members": [
+            {
+              "name": "Torterra",
+              "fainted": 3,
+              "full": 0,
+              "meanHPPercent": 79
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 51
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 29,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 29,
+              "full": 0,
+              "meanHPPercent": 8
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 0,
+              "full": 9,
+              "meanHPPercent": 60
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "move headlongrush 2, move woodhammer 1",
+        "reply": "move wavecrash 1, move stompingtantrum 2",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Torterra",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 94
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 48
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 32,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 32,
+              "full": 0,
+              "meanHPPercent": 0
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 0,
+              "full": 0,
+              "meanHPPercent": 44
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      },
+      {
+        "plan": "move headlongrush 2, move woodhammer 1",
+        "reply": "move protect, switch 3",
+        "us": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Torterra",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Archaludon",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Pelipper",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "them": {
+          "losses": 0,
+          "members": [
+            {
+              "name": "Basculegion",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Garchomp",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Charizard",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            },
+            {
+              "name": "Rillaboom",
+              "fainted": 0,
+              "full": 32,
+              "meanHPPercent": 100
+            }
+          ]
+        },
+        "bothFoesFainted": 0
+      }
+    ]
+  },
+  "witness": {
+    "id": "9ffb32e014194b97027f6d55cecd5e792fd2d61fb2576296ae8645c51c70e454",
+    "plan": "move wideguard, move woodhammer 1",
+    "reply": "move wavecrash 1, move rockslide",
+    "seed": [
+      16794,
+      8181,
+      24216,
+      50857
+    ],
+    "end": [
+      [
+        {
+          "species": "Torterra",
+          "hp": 173,
+          "max": 173,
+          "active": true,
+          "status": ""
+        },
+        {
+          "species": "Rillaboom",
+          "hp": 123,
+          "max": 177,
+          "active": true,
+          "status": ""
+        },
+        {
+          "species": "Archaludon",
+          "hp": 197,
+          "max": 197,
+          "active": false,
+          "status": ""
+        },
+        {
+          "species": "Pelipper",
+          "hp": 137,
+          "max": 137,
+          "active": false,
+          "status": ""
+        }
+      ],
+      [
+        {
+          "species": "Basculegion",
+          "hp": 0,
+          "max": 197,
+          "active": false,
+          "status": "fnt"
+        },
+        {
+          "species": "Garchomp",
+          "hp": 185,
+          "max": 185,
+          "active": true,
+          "status": ""
+        },
+        {
+          "species": "Charizard",
+          "hp": 155,
+          "max": 155,
+          "active": false,
+          "status": ""
+        },
+        {
+          "species": "Rillaboom",
+          "hp": 177,
+          "max": 177,
+          "active": false,
+          "status": ""
+        }
+      ]
+    ],
+    "log": [
+      "|start",
+      "|uhtmlchange|otsrequest|",
+      "|uhtmlchange|otsrequest|",
+      "|switch|p1a: Torterra|Torterra, L50, F|173/173",
+      "|switch|p1b: Rillaboom|Rillaboom, L50, M|177/177",
+      "|switch|p2a: Basculegion|Basculegion, L50, M|197/197",
+      "|switch|p2b: Garchomp|Garchomp, L50, M|185/185",
+      "|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom",
+      "|turn|1",
+      "|move|p1a: Torterra|Wide Guard|p1a: Torterra",
+      "|-singleturn|p1a: Torterra|Wide Guard",
+      "|move|p2b: Garchomp|Rock Slide|p1b: Rillaboom|[spread] ",
+      "|-activate|p1a: Torterra|move: Wide Guard",
+      "|-activate|p1b: Rillaboom|move: Wide Guard",
+      "|move|p1b: Rillaboom|Wood Hammer|p2a: Basculegion",
+      "|-supereffective|p2a: Basculegion|1",
+      "|-damage|p2a: Basculegion|0 fnt",
+      "|faint|p2a: Basculegion",
+      "|-damage|p1b: Rillaboom|112/177|[from] Recoil",
+      "|-heal|p1b: Rillaboom|123/177|[from] Grassy Terrain",
+      "|upkeep"
+    ]
+  }
+}

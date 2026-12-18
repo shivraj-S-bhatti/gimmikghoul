@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gimmikghoul local MCP for Pokémon Champions team analysis | Claude Code and Codex</title>
+<meta name="description" content="Run a local Pokémon Champions doubles simulator from Claude Code, Codex, Gemini CLI, OpenCode or a JSON command line. Check sets and compare switch-ins against counterplay.">
+<link rel="canonical" href="https://shivraj-s-bhatti.github.io/gimmikghoul/agents.html">
+<link rel="icon" href="assets/coin.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&amp;family=Figtree:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="assets/site.css?v=12">
+<style>.glass p{font-size:18px}.glass h1{font-size:clamp(30px,4vw,50px)}.glass h2{font-size:clamp(22px,3vw,30px)}.glass h3{font-size:18px;line-height:1.34}.glass a{font-weight:700}.glass pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;min-width:0}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "Gimmikghoul local MCP for Pokémon Champions team analysis | Claude Code and Codex", "url": "https://shivraj-s-bhatti.github.io/gimmikghoul/agents.html", "description": "Run a local Pokémon Champions doubles simulator from Claude Code, Codex, Gemini CLI, OpenCode or a JSON command line. Check sets and compare switch-ins against counterplay.", "headline": "Gimmikghoul local MCP for Pokémon Champions team analysis | Claude Code and Codex", "author": {"@type": "Person", "name": "Shivraj Bhatti"}, "datePublished": "2026-12-18", "image": "https://shivraj-s-bhatti.github.io/gimmikghoul/assets/social-preview.png"}</script>
+</head><body><main class="wrap"><div class="hero-nav"><nav aria-label="Pages"><a href="./">Workshop</a><a href="torterra.html">Torterra</a><a href="paper.html">Paper</a><a href="lab/">Turn Lab</a><a href="agents.html" aria-current="page">Agents</a></nav></div>
+<section class="glass"><span class="eyebrow">Gimmikghoul · local tools</span><h1>Bring your own agent.</h1>
+<p>Start with the team you want to keep. Ask Claude Code or Codex to find historical sets, check legality and compare changes. Run experiments locally when you need them.</p>
+<div class="tile gold-ring"><span class="k">Try this question</span><p>“Keep Torterra. Find two tournament sets, then check my edited team. Which roles have I lost? Show me the evidence and flag any assumption that depends on a particular matchup.”</p><a href="torterra.html">See the worked example →</a></div></section>
+<section class="glass"><h2>Can I run it without a website?</h2>
+<p>Yes. With Node 22.18 or newer, review the <a href="https://github.com/shivraj-S-bhatti/gimmikghoul">source</a> and prepare the engine once. The simulator runs offline. Your agent provider may still receive your prompts and results.</p>
+<pre>git clone https://github.com/shivraj-S-bhatti/gimmikghoul.git
+cd gimmikghoul
+npm ci
+npm run prepare:lab</pre>
+<div class="grid2"><div class="tile"><h3>Codex</h3><pre>codex mcp add gimmikghoul -- node "$PWD/harness/mcp.mjs"</pre></div><div class="tile"><h3>Claude Code</h3><pre>claude mcp add --scope local --transport stdio gimmikghoul -- node "$PWD/harness/mcp.mjs"</pre></div></div>
+<p>Choose your client and restart it after registration. Other clients can launch the same stdio process. No hosted MCP account is required.</p>
+<div class="row"><a href="https://github.com/shivraj-S-bhatti/gimmikghoul/blob/main/docs/AGENTS.md">Gemini CLI, OpenCode and JSON examples</a><a href="SKILL.md">Agent skill</a><a href="AGENTS.md">Repository guide</a></div></section>
+<section class="glass"><h2>What can the agent actually check?</h2>
+<div class="grid2">
+<div class="tile"><h3>Why did I lose that turn?</h3><p>Use <code>inspect_turn</code> to follow move order and targeting. The log includes hindsight. Ask what was visible before either player chose.</p></div>
+<div class="tile"><h3>Can I make an unusual set work?</h3><p>Use <code>find_sets</code> for historical M-C teams and <code>check_team</code> for current legality and base typing. Check the intended Mega and ability separately.</p></div>
+<div class="tile"><h3>What if my opponent reads the switch?</h3><p>Use <code>get_example</code> and <code>compare_plans</code> to hold each action fixed across possible replies. Opening switches are supported. Mid-turn choices and full games are outside this test.</p></div>
+<div class="tile"><h3>Can my bot try a position?</h3><p>Read the <a href="https://github.com/shivraj-S-bhatti/gimmikghoul/blob/main/docs/COMMUNITY.md#bring-a-bot">local bot protocol</a>. Your policy commits once before seeing the opponent’s reply. The five MCP tools never launch third-party programs.</p></div>
+</div><p>Creators can link <a href="research/position.json">the experiment</a>, credit the original builder and <a href="https://github.com/shivraj-S-bhatti/gimmikghoul/issues/new?template=idea.md">publish a counterexample</a>. Researchers can <a href="paper.html">read the hypothesis</a> or <a href="thesis.html">inspect the team model</a>.</p>
+</section></main><script src="assets/bg.js?v=11"></script></body></html>

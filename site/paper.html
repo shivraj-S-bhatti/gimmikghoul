@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What should a team builder preserve? Pokémon Champions | Gimmikghoul</title>
+<meta name="description" content="A research proposal for measuring creative agency, team viability and learning in Pokémon Champions doubles.">
+<link rel="canonical" href="https://shivraj-s-bhatti.github.io/gimmikghoul/paper.html">
+<link rel="icon" href="assets/coin.png">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{background:#eaf1fc;color:#132448;font:16px/1.48 system-ui,sans-serif;margin:0}
+main,nav{max-width:850px;margin:auto}main{background:white;padding:6%;padding:clamp(20px,5vw,52px);box-shadow:0 4px 32px #182d5b12}
+nav,header,footer{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}nav{padding:17px}
+header{border-bottom:3px solid #1f4daa;padding-bottom:12px;color:#1f4daa;font:bold 13px/1.4 ui-monospace,monospace;letter-spacing:.07em}
+header img{width:32px;vertical-align:middle;margin-right:8px}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.04;letter-spacing:-.05em;margin:24px 0 12px}
+h2{font-size:1.23em;letter-spacing:-.02em;margin:20px 0 5px}
+p{margin:6px 0 10px} .lead{font:1.28em/1.38 Georgia,serif;color:#234782}
+table{border-collapse:collapse;width:100%;font-size:.94em;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;text-align:center;border-bottom:1px solid #d5dfef}
+th:first-child,td:first-child{text-align:left}thead{background:#193f91;color:white}
+mark{background:#ffe592;color:#132448;font-weight:bold;padding:0 4px}
+small,footer{font-size:.82em;color:#425475}small{display:block;margin:6px 0}
+footer{border-top:1px solid #b8c7df;padding-top:10px;margin-top:18px}a{color:#1b4da6;font-weight:650}
+.math{padding:10px 15px;background:#eff5ff;border-left:4px solid #e8b337;font:1.1em/1.45 Georgia,serif}
+@media(max-width:560px){th,td{font-size:12px;padding:6px 3px}}
+@media print{nav{display:none}body{font-size:10.6pt;line-height:1.38;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}main{box-shadow:none;padding:13mm 15mm 10mm}h1{font-size:36pt;margin:18px 0 9px}h2{margin-top:15px}footer{margin-top:14px}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "name": "What should a team builder preserve? Pokémon Champions | Gimmikghoul", "url": "https://shivraj-s-bhatti.github.io/gimmikghoul/paper.html", "description": "A research proposal for measuring creative agency, team viability and learning in Pokémon Champions doubles.", "headline": "What should a team builder preserve? Pokémon Champions | Gimmikghoul", "author": {"@type": "Person", "name": "Shivraj Bhatti"}, "datePublished": "2026-12-18", "image": "https://shivraj-s-bhatti.github.io/gimmikghoul/assets/social-preview.png"}</script>
+</head>
+<body><nav><a href="./">← Gimmikghoul</a><a href="gimmikghoul.pdf">Download one-page PDF ↓</a></nav>
+<main><header><span><img src="assets/coin.png" alt="">GIMMIKGHOUL &nbsp; / &nbsp; RESEARCH NOTE 01</span><span>CHAMPIONS DOUBLES &nbsp; · &nbsp; M-D</span></header>
+<h1>Keep the favourite.</h1>
+<p class="lead">A team builder can improve its score by deleting the reason someone wanted to play. How do we measure whether a tool helped that player?</p>
+<p>I built Gimmikghoul around one request. “I want to keep Torterra. What else can change?” A useful answer preserves what the player values, gives them alternatives they can understand and makes the cost of each change inspectable.</p>
+<h2>One species, two different jobs</h2>
+<p>Only two of the 3,004 team sheets in our three-event M-C archive included Torterra. They illustrate why a species name alone tells us very little about its job.</p>
+<table><thead><tr><th>Event</th><th>Item</th><th>What the builder chose</th></tr></thead><tbody>
+<tr><td>Frankfurt</td><td>White Herb</td><td>Shell Smash, Rock Slide, Earthquake, Protect</td></tr>
+<tr><td>Louisville</td><td>Life Orb</td><td>Wood Hammer, Earthquake, Headlong Rush, Wide Guard</td></tr></tbody></table>
+<small>Anonymous sheets 42 and 2081, September and October 2026. We lack bring rates and player intent. Two examples cannot establish which set is stronger.</small>
+<h2>The design problem</h2>
+<p class="math">V(T, π, F) = Σ<sub>m</sub> F(m) P(win | T, π, m)<br>Keep candidate T if it respects the player’s constraints C and V(T, π, F) ≥ τ.</p>
+<p>T is a team. F is the mix of matchups, and π describes how the player uses the team. The player chooses a viability threshold τ. If the field or the player changes, so can the answer. For a player who values variety, surface different ways to use their favourite among viable teams. Keep uncertainty visible when the data cannot settle viability.</p>
+<p>Learning can be invisible in win rate. A player who wins half their games against stronger opponents may have improved. Track opponent strength and voluntary reuse alongside results. A one-turn simulator can verify an interaction. Estimating V requires complete games and a stated population.</p>
+<h2>A test that could change the product</h2>
+<p>Give builders matched tasks in random order, once with basic legality and typing checks and once with the same checks plus historical examples and editable comparisons. Hold time constant. Before each task, record what the player wants to preserve. A week later, ask which team they actually played and have them adapt it unaided to a new matchup.</p>
+<p><strong>Hypothesis.</strong> More builders will reuse a team that still meets their original goal. Compare paired reuse rates with uncertainty across players. Report dropped constraints, rejected ideas and later performance separately. If only the number of drafts grows, the tool has missed its goal.</p>
+<footer><span>Shivraj Bhatti · 18 Dec 2026 · Proposed study</span><span><a href="https://shivraj-s-bhatti.github.io/gimmikghoul/torterra.html">Team examples</a> · <a href="https://shivraj-s-bhatti.github.io/gimmikghoul/data.html">Data</a> · <a href="https://github.com/shivraj-S-bhatti/gimmikghoul">Source</a></span></footer></main>
+</body></html>

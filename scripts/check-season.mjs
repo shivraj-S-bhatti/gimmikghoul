@@ -32,3 +32,11 @@ assert.equal(
 console.log(live.label, live.end, live.source);
 const end = Date.parse(live.end);
 if (end - now <= 14 * 86400000) activeSeason(end);
+
+const teamIndex = JSON.parse(readFileSync(new URL('../site/data/team-index.json', import.meta.url)));
+assert.equal(
+  teamIndex.revision,
+  live.revision,
+  'Regenerate the team index with node scripts/team-index.mjs',
+);
+assert.equal(teamIndex.season, live.label);

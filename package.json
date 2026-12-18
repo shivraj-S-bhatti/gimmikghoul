@@ -18,13 +18,17 @@
     "studies": "GG_REGULATION=M-D node harness/research.mjs",
     "studies:verify": "GG_REGULATION=M-D node --test harness/research.check.mjs && npm run -s studies -- --check",
     "bots": "node harness/projects.mjs",
-    "season:check": "node scripts/check-season.mjs"
+    "season:check": "node scripts/check-season.mjs",
+    "tools": "node harness/tools.mjs",
+    "mcp": "node harness/mcp.mjs"
   },
   "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
     "esbuild": "0.25.12",
     "redis": "5.9.0",
     "ts-chacha20": "1.2.0",
-    "yaml": "2.9.1"
+    "yaml": "2.9.1",
+    "zod": "4.6.7"
   },
   "description": "Agent-assisted Pokemon team theory exploration with conditional graphs and selected native checks",
   "engines": {

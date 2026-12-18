@@ -1,0 +1,22 @@
+name: Check workshop and local agent tools
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run prepare:lab
+      - run: npm test
+      - run: npm run lab:verify
+      - run: node scripts/team-index.mjs && git diff --exit-code -- site/data/team-index.json
+      - run: cmp .agents/skills/gimmikghoul/SKILL.md site/SKILL.md

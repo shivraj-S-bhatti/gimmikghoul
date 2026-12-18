@@ -24,7 +24,7 @@ if (
 )
   throw Error('Expected Champions doubles rules.');
 const validator = TeamValidator.get(format);
-const dex = Dex.forFormat(format);
+export const dex = Dex.forFormat(format);
 const check = (ok, message) => {
   if (!ok) throw Error(message);
 };
@@ -56,14 +56,14 @@ export function sheet(text) {
 function choose(b, id, s) {
   if (!b.choose(id, s)) throw Error(b[id].choice.error || 'Illegal choice');
 }
-function start(teams, orders, seed) {
+export function start(teams, orders, seed) {
   const b = new Battle({ formatid: format, seed, strictChoices: true });
   for (let k = 0; k < 2; k++)
     b.setPlayer('p' + (k + 1), { name: k ? 'Opponent' : 'Player', team: structuredClone(teams[k]) });
   for (let k = 0; k < 2; k++) choose(b, 'p' + (k + 1), 'team ' + orders[k].join(''));
   return b;
 }
-function seedFor(seed, i) {
+export function seedFor(seed, i) {
   const hash = createHash('sha256')
     .update('gg-v1/' + seed + '/' + i)
     .digest();
@@ -104,7 +104,7 @@ function describe(set, p) {
     stats: { hp: p.maxhp, ...p.storedStats },
   };
 }
-function trial(b, commands, focus, goal) {
+export function trial(b, commands, focus, goal) {
   const subject = b.p1.active[focus - 1],
     before = subject.boosts.atk;
   for (let k = 0; k < 2; k++) choose(b, 'p' + (k + 1), commands[k]);

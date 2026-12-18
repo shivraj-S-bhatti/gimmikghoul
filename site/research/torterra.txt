@@ -1,0 +1,53 @@
+Torterra @ White Herb
+Ability: Shell Armor
+EVs: 3 HP / 32 Atk / 2 SpD / 29 Spe
+Adamant Nature
+- Shell Smash
+- Rock Slide
+- Headlong Rush
+- Wide Guard
+
+Rillaboom @ Miracle Seed
+Ability: Grassy Surge
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Fake Out
+- Grassy Glide
+- Wood Hammer
+- U-turn
+
+Archaludon @ Leftovers
+Ability: Stamina
+EVs: 32 HP / 2 SpA / 32 SpD
+Calm Nature
+- Electro Shot
+- Dragon Pulse
+- Snarl
+- Protect
+
+Pelipper @ Life Orb
+Ability: Drizzle
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Weather Ball
+- Hurricane
+- Wide Guard
+- Protect
+
+Garchomp @ Lum Berry
+Ability: Rough Skin
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Earthquake
+- Rock Slide
+- Dragon Claw
+- Stomping Tantrum
+
+Incineroar @ Sitrus Berry
+Ability: Intimidate
+EVs: 32 HP / 2 Atk / 32 SpD
+Careful Nature
+- Fake Out
+- Flare Blitz
+- Parting Shot
+- Protect

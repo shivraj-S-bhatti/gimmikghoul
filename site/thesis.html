@@ -11,10 +11,11 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <link rel="stylesheet" href="assets/site.css?v=12">
 <style>.glass p, .glass li { font-size: 17px; line-height: 1.6; } .glass ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; max-width: 70ch; }</style>
+<link rel="canonical" href="https://shivraj-s-bhatti.github.io/gimmikghoul/thesis.html">
 </head>
 <body>
 <div class="wrap">
-  <div class="hero-nav"><nav aria-label="Pages"><a href="./">Report</a><a href="explore.html">Explore</a><a href="thesis.html" aria-current="page">Thesis</a><a href="data.html">Data &amp; harness</a><a href="https://github.com/shivraj-S-bhatti/gimmikghoul">GitHub</a></nav></div>
+  <div class="hero-nav"><nav aria-label="Pages"><a href="./">Workshop</a><a href="report.html">Report</a><a href="explore.html">Explore</a><a href="thesis.html" aria-current="page">Thesis</a><a href="data.html">Data &amp; harness</a><a href="https://github.com/shivraj-S-bhatti/gimmikghoul">GitHub</a></nav></div>
   <section class="glass">
     <div class="row" style="gap:22px;align-items:center"><span class="coin" style="width:104px;height:104px"><img src="assets/scientist.png" alt="Gimmikghoul, a Gimmighoul in a lab coat with coin spectacles"></span><div style="display:grid;gap:8px;flex:1 1 360px;min-width:0"><span class="eyebrow">GIMMIKWATCH · THESIS</span><h1>A metagame is a market of plans</h1></div></div>
     <p>Players copy what won last week, and they prepare for what they expect to face. So a plan's edge depends on two things: how strong it is, and who else shows up. Represent each team by the plans it runs, learn how plans do against each other from real matches, and you can say <em>why</em> a team won <em>at that event</em>, why a near-identical team didn't, and where the field left room.</p>
@@ -59,9 +60,12 @@
     <p>Balduzzi and colleagues separate symmetric zero-sum games into a transitive part and a cyclic part. The ratio above is only a description of this fitted model. It ignores the covariance between the two terms, and an antisymmetric term on overlapping plan activations isn't a purely cyclic component, so it doesn't say what share of wins comes from strength or from loops. The evidence for cycles is in the raw records. Staraptor Offense beats Tyranitar Sand (67-46), which beats Froslass Snow (39-33), which beats Staraptor Offense (59-32).</p>
   </section>
 
-  <section class="glass">
+  <section id="field" class="glass">
     <span class="k">5 · Value against a field</span>
     <h2>Why now</h2>
+    <div class="tile gold-ring"><h3>Read the equation as a schedule of opponents</h3>
+    <p>Imagine 100 games. Your team wins 60% against one family and 40% against another. If you meet the first family 70 times and the second 30 times, expect 42 + 12 = 54 wins. Reverse the schedule and expect 18 + 28 = 46. The eight-point drop needs no team change.</p>
+    <p>Those numbers are illustrative. In the archive, we hold matchup estimates fixed to isolate the effect of a changing field. If players also learn, their matchup rates can move too. We cannot separate those effects from a single player’s record. <a href="paper.html">See how the workshop treats individual goals.</a></p></div>
     <p>Let <span class="math">\(f^{(e)}\)</span> be the share of each plan at event <span class="math">\(e\)</span>, and <span class="math">\(P_{ab}\)</span> plan <span class="math">\(a\)</span>'s win rate against <span class="math">\(b\)</span>, shrunk toward one half with <span class="math">\(\alpha = 20\)</span> virtual games so thin records can't dominate:</p>
     <div class="math">$$P_{ab} = \frac{w_{ab} + \alpha/2}{w_{ab} + l_{ab} + \alpha}, \qquad V_a\big(f^{(e)}\big) = \sum_b f^{(e)}_b\, P_{ab}.$$</div>
     <p>Shares sum to one, so their changes sum to zero, and the change in a plan's value between events splits exactly into opponent-by-opponent terms:</p>
