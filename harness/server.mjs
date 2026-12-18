@@ -1,9 +1,10 @@
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { extname } from 'node:path';
-import { format, run, sheet } from './engine.mjs';
+import { requireLive } from './seasons.mjs';
+import { season, run, sheet } from './engine.mjs';
 import { providers, ask } from './agents.mjs';
-if (format !== 'gen9championsvgc2026regmc') throw Error('Turn Lab requires M-C. Use npm run studies for M-D.');
+requireLive(season);
 
 const host = '127.0.0.1:4336';
 const mime = {
@@ -28,7 +29,14 @@ createServer(async (req, res) => {
   const path = req.url.split('?')[0];
   if (req.method === 'GET') {
     if (path === '/') return res.writeHead(302, { Location: '/lab/' }).end();
-    if (path === '/api/lab') return send(200, { version: 1 });
+    if (path === '/api/lab') {
+      try {
+        requireLive(season);
+      } catch (e) {
+        return send(409, { error: e.message });
+      }
+      return send(200, { version: 2, format: season.format, revision: season.revision });
+    }
     const sprite = /^\/sprites\/[a-z0-9]+\.png$/.test(path);
     if (
       !sprite &&
@@ -52,6 +60,9 @@ createServer(async (req, res) => {
   )
     return send(403, { error: 'Use the local workspace.' });
   try {
+    requireLive(season);
+    if (req.headers['x-gg-format'] !== season.format || req.headers['x-gg-revision'] !== season.revision)
+      return send(409, { error: 'The engine changed. Refresh Turn Lab.' });
     let size = 0,
       parts = [];
     for await (const chunk of req) {

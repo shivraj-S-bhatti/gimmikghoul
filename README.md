@@ -14,7 +14,7 @@ The ambition is a shared reasoning canvas: people and agents build conditional p
 
 [Try the Typhlosion puzzle, test Delphox, or bring a bot](docs/COMMUNITY.md) · [Inspect 15 Regulation M-D experiments](research/evidence/turns-md.json)
 
-After `npm ci`, run `npm run prepare:md` and `npm run -s studies -- priority`. The M-D command line uses a separate engine from the M-C browser lab. Search project links with `npm run -s bots`.
+After `npm ci`, run `npm run prepare:md` and `npm run -s studies -- priority`. Research studies pin their original rules. Turn Lab follows the [current Champions doubles season](harness/seasons.mjs). Search project links with `npm run -s bots`.
 
 ## Turn Lab
 
@@ -31,8 +31,8 @@ npm run lab
 Open [Turn Lab](http://127.0.0.1:4336/lab/). Requires Node 22.18 or newer. The first build downloads a pinned Pokémon Showdown archive. The simulator then runs offline. The Pages version under `site/lab/` shows saved trials. Editing and client connections run locally.
 
 - Choose a matchup, then select either result to see the same starting seed on each side. Click a Pokémon to inspect the starting set. The turn log summarizes selected events. Expand the engine log for the underlying turn.
-- **Edit & run** creates a copy in this session. Paste six Showdown sets on each side with Champions points. Pick two leads and two reserves per side. Choose both sides’ moves for each line. Only the first turn of Regulation M-C is supported. Mid-turn replacement choices are unsupported. Each line scores the selected lead against one goal. No game win probability is estimated.
-- **Export** saves the input, paired counts and logs. Export before reloading. Run `node harness/engine.mjs - < experiment.json` to replay the file, or supply a case number from 1 to 5. Run `npm run lab:verify` to check the engine and client adapters and reproduce the saved examples. Maintainers can rebuild snapshots with `node harness/snapshots.mjs`.
+- **Edit & run** creates a copy in this session. Paste six Showdown sets on each side with Champions points. Pick two leads and two reserves per side. Choose both sides’ moves for each line. Turn Lab simulates the first turn under the current Champions doubles rules. Mid-turn replacement choices are unsupported. Each line scores the selected lead against one goal. No game win probability is estimated.
+- **Export** saves the input, paired counts and logs. Export before reloading. Run `node harness/engine.mjs - < experiment.json` to replay the file, or supply a case number from 1 to 5. Run `npm run lab:verify` to check the engine and client adapters and reproduce the saved examples. For older exports, set `GG_REGULATION` to the recorded season for preparation and CLI replay. See the [season update procedure](docs/SEASONS.md).
 - **Chat** can copy a brief or call a local client. Sign in through your terminal with `codex login`, `claude auth login` or `opencode auth login`. Review context before sending. Your selected provider receives the input teams, results, selected trial, recent chat and your question and may charge for usage. OpenCode may retain chats locally. The CLI tool restrictions do not provide OS isolation. Stop the loopback server with Ctrl+C after use.
 
 ## Gimmikwatch: the Reg M-C meta as a market of plans

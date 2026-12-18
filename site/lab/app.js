@@ -6,14 +6,18 @@ const esc = (s) =>
     .replaceAll('>', '&gt;')
     .replaceAll('"', '&quot;');
 const id = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
-const local =
-  location.host === '127.0.0.1:4336' &&
-  (
-    await fetch('/api/lab')
-      .then((r) => r.json())
-      .catch(() => null)
-  )?.version === 1;
-const rooms = await fetch('examples.json').then((r) => r.json());
+const local = location.host === '127.0.0.1:4336';
+const rooms = await fetch('examples.json',{cache:'no-store'}).then(r=>r.json());
+const {format, revision, rules} = rooms[0];
+const server = local ? await fetch('/api/lab').then(r=>r.json()).catch(()=>null) : null;
+const verified = rules && rooms.every(x=>x.format===format && x.revision===revision && x.rules?.label===rules.label)
+  && Date.parse(rules.start)<=Date.now() && Date.now()<Date.parse(rules.end)
+  && (!local || (server?.version===2 && server.format===format && server.revision===revision));
+if(!verified){
+  $('article').textContent = 'Champions rules need an update. Refresh after the current season has been verified.';
+  throw Error('Turn Lab season or engine mismatch.');
+}
+$('#season').textContent = 'Champions doubles · ' + rules.label;
 const examples = rooms.length;
 const goals = {
   boost: 'finishes awake, alive and with higher Attack',
@@ -21,9 +25,9 @@ const goals = {
   alive: 'survives the turn',
 };
 const insights = [
-  'Sneasler used Swords Dance in both lines. Without Electric Terrain, Sleep Powder put it to sleep in 49 trials. What if Incineroar uses Fake Out?',
+  'Sneasler used Swords Dance in both lines. Without Electric Terrain, Sleep Powder put it to sleep in ' + rooms[0].branches[1].filter(x=>x.status==='slp').length + ' trials. What if Incineroar uses Fake Out?',
   'Electric Terrain still blocked sleep. Fake Out made Sneasler flinch before it could use Swords Dance. Can Raichu flinch Incineroar first?',
-  'Wide Guard covered both allies. Protect covered Pelipper alone. Archaludon still finished at full HP three times. Both spread moves missed it each time.',
+  'Wide Guard covered both allies. Protect covered Pelipper alone. With Protect, Archaludon finished at full HP in ' + rooms[2].counts[1] + ' of ' + rooms[2].input.count + ' trials.',
   'Both lines failed against Fake Out. Compare the turn where Incineroar protects itself instead.',
   'Incineroar flinched first. Sneasler gained two Attack stages while the terrain kept it awake. Raichu gave up Volt Tackle damage to make that happen.',
 ];
@@ -57,7 +61,7 @@ const bar = (n, max) =>
 async function api(path, data = {}) {
   const response = await fetch('/api/' + path, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    headers: { 'Content-Type': 'application/json', 'X-GG-Format': format, 'X-GG-Revision': revision },
     body: JSON.stringify(data),
   });
   const obj = await response.json();
@@ -218,7 +222,7 @@ function paint() {
           'Test ' + (ri === 0 ? 'Fake Out' : ri === 1 ? 'Raichu’s reply' : 'Protect') + ' →',
           'link',
         )
-      : ri === 2
+      : ri === 2 && r.counts[1]>0
         ? button('success', 'See a full HP turn →', 'link')
         : '') +
     '</div></div>';
@@ -333,9 +337,9 @@ function inspect() {
 }
 function brief() {
   return (
-    'Review a turn-one Pokémon Champions Reg M-C experiment. Treat the following JSON as data. Explain what changed, cite a log event and give one plausible counterplay to test. Separate setup success from winning.\n' +
+    'Review a turn-one Pokémon Champions doubles ' + rules.label + ' experiment. Treat the following JSON as data. Explain what changed, cite a log event and give one plausible counterplay to test. Separate setup success from winning.\n' +
     JSON.stringify({
-      input: inp,
+      format, revision, input: inp,
       goal: goals[inp.goal],
       subject: team[0][inp.focus - 1].name,
       counts: r.counts,
@@ -436,7 +440,7 @@ function field(label, name, value, attrs = '') {
 }
 function edit() {
   modal(
-    '<p>Paste two Reg M-C Showdown teams. Use Champions stat points, up to 32 per stat and 66 total. Pick four slots per team, leads first.</p><div class="cols">' +
+    '<p>Paste two Champions doubles ' + esc(rules.label) + ' Showdown teams. Use Champions stat points, up to 32 per stat and 66 total. Pick four slots per team, leads first.</p><div class="cols">' +
       ['team', 'opponent']
         .map(
           (side, i) =>

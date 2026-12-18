@@ -1,25 +1,28 @@
 import { createHash } from 'node:crypto';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
+import { selectSeason } from './seasons.mjs';
 import { cases } from './examples.mjs';
 
 const require = createRequire(import.meta.url);
-const md = process.env.GG_REGULATION === 'M-D';
-if (!['M-C', 'M-D', undefined].includes(process.env.GG_REGULATION)) throw Error('Use M-C or M-D.');
-export const format = md ? 'gen9championsvgc2026regmd' : 'gen9championsvgc2026regmc';
-export const revision = md
-  ? '7aa073fb2e466ad984fa24619312f87e42543a46'
-  : 'a833737d8408322c8b1e821dee16af07b1fd9234';
-const dist = new URL(
-  md ? '../.cache/regmd/showdown/dist/' : '../.cache/showdown/dist/',
-  import.meta.url,
-);
-if (readFileSync(new URL('revision', dist), 'utf8') !== revision)
-  throw Error('Restore the pinned engine with npm run ' + (md ? 'prepare:md' : 'prepare:lab'));
+export const season = selectSeason(process.env.GG_REGULATION);
+export const { format, revision } = season;
+const dist = new URL('../' + season.cache + '/showdown/dist/', import.meta.url);
+if (
+  !existsSync(new URL('revision', dist)) ||
+  readFileSync(new URL('revision', dist), 'utf8') !== revision
+)
+  throw Error('Restore this engine with GG_REGULATION=' + season.label + ' npm run prepare:lab');
 const { Teams, TeamValidator, Battle, Dex, toID } = require(
   fileURLToPath(new URL('sim/index.js', dist)),
 );
+if (
+  !Dex.formats.get(format).exists ||
+  Dex.formats.get(format).gameType !== 'doubles' ||
+  Dex.formats.get(format).mod !== 'champions'
+)
+  throw Error('Expected Champions doubles rules.');
 const validator = TeamValidator.get(format);
 const dex = Dex.forFormat(format);
 const check = (ok, message) => {

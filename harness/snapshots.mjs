@@ -1,9 +1,13 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { cases } from './examples.mjs';
-import { format, run } from './engine.mjs';
-if (format !== 'gen9championsvgc2026regmc') throw Error('Turn Lab requires M-C. Use npm run studies for M-D.');
+import { requireLive } from './seasons.mjs';
+import { season, run } from './engine.mjs';
+requireLive(season);
 const path = new URL('../site/lab/examples.json', import.meta.url);
-const results = cases.map(run);
+const results = cases.map((c) => ({
+  ...run(c),
+  rules: { label: season.label, start: season.start, end: season.end },
+}));
 for (const r of results) console.log(r.input.title, r.counts, r.paired);
 const data = JSON.stringify(results) + '\n';
 if (process.argv.includes('--check')) {

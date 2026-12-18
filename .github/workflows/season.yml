@@ -1,0 +1,18 @@
+name: Check Champions doubles season
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths: ['harness/seasons.mjs', 'scripts/check-season.mjs', 'site/lab/examples.json']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run season:check

@@ -4,16 +4,19 @@ import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import {build} from 'esbuild';
 
-const md = process.argv.includes('--regmd');
-export const revision = md ? '7aa073fb2e466ad984fa24619312f87e42543a46' : 'a833737d8408322c8b1e821dee16af07b1fd9234';
-const root = path.resolve(md ? '.cache/regmd' : '.cache');
+import {selectSeason} from '../harness/seasons.mjs';
+
+const engineOnly = process.argv.includes('--engine-only') || process.argv.includes('--regmd');
+// The September research dataset always uses its original rules.
+const season = selectSeason(!engineOnly ? 'M-C' : process.argv.includes('--regmd') ? 'M-D' : process.env.GG_REGULATION);
+export const revision = season.revision;
+const root = path.resolve(season.cache);
 await fs.mkdir(root, {recursive: true});
 const sources = [
   ['showdown.tar.gz', `https://codeload.github.com/smogon/pokemon-showdown/tar.gz/${revision}`],
   ['usage.json', 'https://www.smogon.com/stats/2026-09/chaos/gen9championsvgc2026regmc-1500.json'],
   ['official-roster.html', 'https://web-view.app.pokemonchampions.jp/battle/pages/events/rs178955680104qaiodg/en/pokemon.html'],
 ];
-const engineOnly = md || process.argv.includes('--engine-only');
 if (engineOnly) sources.length = 1;
 const manifest = [];
 for (const [file, url] of sources) {
@@ -29,7 +32,7 @@ for (const [file, url] of sources) {
   manifest.push({file, url, cached, inspectedAt: new Date().toISOString(), bytes: bytes.length,
     sha256: createHash('sha256').update(bytes).digest('hex')});
 }
-const expected = md ? '3659423851f7779425098bfcd39833c17100e53b05e2df71a3e1cf267a03b70e' : 'c255b7b1acc707b398a602f1ec071548ae40a9a9528eeac33cfe118fd985f971';
+const expected = season.digest;
 if (manifest[0].sha256 !== expected)
   throw Error('Unexpected Showdown archive. Check the pinned revision before building.');
 await fs.mkdir(path.join(root, 'showdown'), {recursive: true});
