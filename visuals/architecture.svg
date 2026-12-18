@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 566" width="960" height="566" role="img" aria-labelledby="title desc">
+  <title id="title">How a team idea becomes a reproducible Gimmikghoul experiment</title>
+  <desc id="desc">A player sets the goal. An optional agent proposes alternatives. Team reports, game mechanics and tournament sheets inform local trials. Share the evidence and fork the idea. Transcript and replay feeds, automatic search and a bot arena are planned.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#2956c4"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; text-anchor: middle; fill: #102552; font-size: 20px }
+      .title { font-size: 25px; font-weight: 700 }
+      .label { font-size: 17px; font-weight: 700; letter-spacing: 1.8px; fill: #214bad }
+      .light { fill: #fff }
+      .wire { fill: none; stroke: #2956c4; stroke-width: 3.5; stroke-linejoin: round; marker-end: url(#arrow) }
+    </style>
+  </defs>
+  <rect width="960" height="566" rx="22" fill="#e2edff"/>
+  <g class="wire">
+    <path d="M449 66H489"/>
+    <path d="M694 109V130H164V151"/>
+    <path d="M460 130V151"/>
+    <path d="M694 130H756V151"/>
+    <path d="M164 243V265H460V286"/>
+    <path d="M756 243V265H460V286"/>
+    <path d="M460 243V286"/>
+    <path d="M460 374V402"/>
+    <path d="M802 441H918V66H892"/>
+  </g>
+  <rect x="28" y="23" width="421" height="86" rx="15" fill="#ffdb66"/>
+  <text class="title" x="238" y="59">Your team, your goal</text>
+  <text x="238" y="88">“Keep Torterra. What can change?”</text>
+  <rect x="494" y="23" width="394" height="86" rx="15" fill="#fff"/>
+  <text class="title" x="691" y="59">Draft alternatives</text>
+  <text x="691" y="88">Solo or with Claude / Codex</text>
+  <g fill="#fff" stroke="#b4cbf7" stroke-width="2">
+    <rect x="28" y="156" width="272" height="87" rx="14"/>
+    <rect x="324" y="156" width="272" height="87" rx="14"/>
+    <rect x="620" y="156" width="272" height="87" rx="14"/>
+  </g>
+  <text class="label" x="164" y="190">KNOWLEDGE</text>
+  <text x="164" y="220">Team reports &amp; studies</text>
+  <text class="label" x="460" y="190">MECHANICS</text>
+  <text x="460" y="220">Legality &amp; damage</text>
+  <text class="label" x="756" y="190">METAGAME</text>
+  <text x="756" y="220">3,004 archived sheets</text>
+  <rect x="98" y="291" width="724" height="83" rx="15" fill="#2856c9"/>
+  <text class="title light" x="460" y="325">Local experiment harness  ·  CLI / MCP</text>
+  <text class="light" x="460" y="354">Compare one turn against several replies. Inspect the logs.</text>
+  <rect x="118" y="407" width="684" height="68" rx="14" fill="#102552"/>
+  <text class="title light" x="460" y="449">Share a result or counterexample</text>
+  <text class="label" transform="translate(940 255) rotate(-90)">FORK &amp; RETEST</text>
+  <rect x="28" y="499" width="904" height="49" rx="12" stroke="#6c90cc" stroke-dasharray="6 5" stroke-width="2" fill="#f2f7ff"/>
+  <text class="label" x="131" y="530">PLANNED</text>
+  <text x="536" y="530">Transcript and replay feeds   ·   Automated search   ·   Bot arena</text>
+</svg>
