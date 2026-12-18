@@ -1,0 +1,707 @@
+{
+  "format": "gen9championsvgc2026regmd",
+  "revision": "7aa073fb2e466ad984fa24619312f87e42543a46",
+  "studies": {
+    "lum": {
+      "question": "Can both attackers threaten a knockout?",
+      "sha256": "feb79d14eb657fdefea94e063d235b9add098017b53dfdc60023fc321672e417",
+      "leads": [
+        [
+          "Typhlosion-Hisui",
+          "Tsareena"
+        ],
+        [
+          "Basculegion",
+          "Garchomp"
+        ]
+      ],
+      "lines": [
+        "move eruption, move lowsweep 2",
+        "move shadowball 1, move tripleaxel 2"
+      ],
+      "reply": "move aquajet 1, move rockslide",
+      "seed": 17,
+      "trialsPerLine": 64,
+      "counts": {
+        "alive": [
+          64,
+          64
+        ],
+        "foeLeftFainted": [
+          0,
+          62
+        ],
+        "foeRightFainted": [
+          3,
+          44
+        ],
+        "bothFoesFainted": [
+          0,
+          44
+        ],
+        "erupted": [
+          64,
+          0
+        ],
+        "fullHpEruption": [
+          64,
+          0
+        ]
+      }
+    },
+    "lumShield": {
+      "question": "Can both attackers threaten a knockout?",
+      "sha256": "c39cb31e19bf0faf0cbeb8df006e39aed4d8f70140963e77b2030766a066dfb7",
+      "leads": [
+        [
+          "Typhlosion-Hisui",
+          "Tsareena"
+        ],
+        [
+          "Basculegion",
+          "Garchomp"
+        ]
+      ],
+      "lines": [
+        "move eruption, move lowsweep 2",
+        "move shadowball 1, move tripleaxel 2"
+      ],
+      "reply": "move protect, move rockslide",
+      "seed": 17,
+      "trialsPerLine": 64,
+      "counts": {
+        "alive": [
+          64,
+          64
+        ],
+        "foeLeftFainted": [
+          0,
+          0
+        ],
+        "foeRightFainted": [
+          0,
+          44
+        ],
+        "bothFoesFainted": [
+          0,
+          0
+        ],
+        "erupted": [
+          64,
+          0
+        ],
+        "fullHpEruption": [
+          64,
+          0
+        ]
+      }
+    },
+    "lumWave": {
+      "question": "Can both attackers threaten a knockout?",
+      "sha256": "017bd5583fcd263b50ac7b58fdf35dac67f7234a1c2c01b01ea0ef7f95e321fa",
+      "leads": [
+        [
+          "Typhlosion-Hisui",
+          "Tsareena"
+        ],
+        [
+          "Basculegion",
+          "Garchomp"
+        ]
+      ],
+      "lines": [
+        "move eruption, move lowsweep 2",
+        "move shadowball 1, move tripleaxel 2"
+      ],
+      "reply": "move wavecrash 1, move rockslide",
+      "seed": 17,
+      "trialsPerLine": 64,
+      "counts": {
+        "alive": [
+          0,
+          62
+        ],
+        "foeLeftFainted": [
+          0,
+          62
+        ],
+        "foeRightFainted": [
+          0,
+          48
+        ],
+        "bothFoesFainted": [
+          0,
+          48
+        ],
+        "erupted": [
+          64,
+          0
+        ],
+        "fullHpEruption": [
+          64,
+          0
+        ]
+      }
+    },
+    "form": {
+      "question": "How does Mega Evolution change Earthquake exposure?",
+      "sha256": "0995cd30e964feb267688bfec8957a226508723fc56f362e217432b04490d925",
+      "leads": [
+        [
+          "Delphox",
+          "Indeedee"
+        ],
+        [
+          "Excadrill",
+          "Archaludon"
+        ]
+      ],
+      "lines": [
+        "move expandingforce 1 mega, move protect",
+        "move expandingforce 1, move protect"
+      ],
+      "reply": "move earthquake, move dragonpulse 2",
+      "seed": 17,
+      "trialsPerLine": 64,
+      "counts": {
+        "alive": [
+          64,
+          0
+        ],
+        "foeLeftFainted": [
+          0,
+          0
+        ],
+        "foeRightFainted": [
+          0,
+          0
+        ],
+        "bothFoesFainted": [
+          0,
+          0
+        ],
+        "levitate": [
+          64,
+          0
+        ],
+        "spread": [
+          0,
+          64
+        ]
+      }
+    },
+    "breaker": {
+      "question": "How does Mega Evolution change Earthquake exposure?",
+      "sha256": "26ed1a1f2e4606c2db4566dacbcda53bb0235d7451bd546b908ea59910291116",
+      "leads": [
+        [
+          "Delphox",
+          "Indeedee"
+        ],
+        [
+          "Excadrill",
+          "Archaludon"
+        ]
+      ],
+      "lines": [
+        "move expandingforce 1 mega, move protect",
+        "move expandingforce 1, move protect"
+      ],
+      "reply": "move earthquake, move dragonpulse 2",
+      "seed": 17,
+      "trialsPerLine": 64,
+      "counts": {
+        "alive": [
+          0,
+          0
+        ],
+        "foeLeftFainted": [
+          0,
+          0
+        ],
+        "foeRightFainted": [
+          0,
+          0
+        ],
+        "bothFoesFainted": [
+          0,
+          0
+        ],
+        "levitate": [
+          0,
+          0
+        ],
+        "spread": [
+          0,
+          64
+        ]
+      }
+    },
+    "gravity": {
+      "question": "What does restoring spread Expanding Force cost?",
+      "sha256": "402d05f119155c82639906fdec43699b7d562c983c6bd3168eea98159fee7fb6",
+      "leads": [
+        [
+          "Delphox",
+          "Indeedee"
+        ],
+        [
+          "Excadrill",
+          "Archaludon"
+        ]
+      ],
+      "lines": [
+        "move expandingforce 1 mega, move gravity",
+        "move expandingforce 1 mega, move protect"
+      ],
+      "reply": "move earthquake, move dragonpulse 2",
+      "seed": 17,
+      "trialsPerLine": 64,
+      "counts": {
+        "alive": [
+          0,
+          64
+        ],
+        "foeLeftFainted": [
+          0,
+          0
+        ],
+        "foeRightFainted": [
+          3,
+          0
+        ],
+        "bothFoesFainted": [
+          0,
+          0
+        ],
+        "levitate": [
+          0,
+          64
+        ],
+        "spread": [
+          64,
+          0
+        ]
+      }
+    },
+    "support": {
+      "question": "Can Follow Me redirect Earthquake?",
+      "sha256": "43dc7e2250babe999320bc0c47a3337a76fc4e9b062bc61b2a8cda745c1caffc",
+      "leads": [
+        [
+          "Metagross",
+          "Indeedee-F"
+        ],
+        [
+          "Excadrill",
+          "Archaludon"
+        ]
+      ],
+      "lines": [
+        "move psychicfangs 1 mega, move helpinghand -1",
+        "move psychicfangs 1 mega, move followme"
+      ],
+      "reply": "move earthquake, move dragonpulse 2",
+      "seed": 17,
+      "trialsPerLine": 64,
+      "counts": {
+        "alive": [
+          62,
+          62
+        ],
+        "foeLeftFainted": [
+          0,
+          0
+        ],
+        "foeRightFainted": [
+          0,
+          0
+        ],
+        "bothFoesFainted": [
+          0,
+          0
+        ],
+        "quakeDamage": [
+          64,
+          64
+        ]
+      }
+    },
+    "priority": {
+      "question": "Can Typhlosion use Eruption before taking damage?",
+      "sha256": "c853880df93c7e7c74d9b06c7712553432a8843769a0098681edbb7a84257269",
+      "leads": [
+        [
+          "Typhlosion-Hisui",
+          "Tsareena"
+        ],
+        [
+          "Basculegion",
+          "Garchomp"
+        ]
+      ],
+      "lines": [
+        "move eruption, move lowsweep 2",
+        "move eruption, move zenheadbutt 2"
+      ],
+      "reply": "move aquajet 1, move rockslide",
+      "seed": 17,
+      "trialsPerLine": 64,
+      "counts": {
+        "alive": [
+          64,
+          64
+        ],
+        "foeLeftFainted": [
+          0,
+          0
+        ],
+        "foeRightFainted": [
+          3,
+          1
+        ],
+        "bothFoesFainted": [
+          0,
+          0
+        ],
+        "erupted": [
+          64,
+          51
+        ],
+        "fullHpEruption": [
+          64,
+          9
+        ]
+      }
+    },
+    "scarf": {
+      "question": "Can Typhlosion use Eruption before taking damage?",
+      "sha256": "67818302c7dc5653d6535918c07c9cab3b643d337963982f36876b1ddaa68a1b",
+      "leads": [
+        [
+          "Typhlosion-Hisui",
+          "Tsareena"
+        ],
+        [
+          "Basculegion",
+          "Garchomp"
+        ]
+      ],
+      "lines": [
+        "move eruption, move lowsweep 2",
+        "move eruption, move zenheadbutt 2"
+      ],
+      "reply": "move aquajet 1, move rockslide",
+      "seed": 17,
+      "trialsPerLine": 64,
+      "counts": {
+        "alive": [
+          64,
+          64
+        ],
+        "foeLeftFainted": [
+          0,
+          0
+        ],
+        "foeRightFainted": [
+          0,
+          0
+        ],
+        "bothFoesFainted": [
+          0,
+          0
+        ],
+        "erupted": [
+          51,
+          51
+        ],
+        "fullHpEruption": [
+          2,
+          2
+        ]
+      }
+    },
+    "pivot": {
+      "question": "Can we take out Basculegion instead?",
+      "sha256": "f092957610bec30b9bce8de5d349c9298ffd7a9f47ccfe97f942be1f906d778c",
+      "leads": [
+        [
+          "Typhlosion-Hisui",
+          "Tsareena"
+        ],
+        [
+          "Basculegion",
+          "Garchomp"
+        ]
+      ],
+      "lines": [
+        "move eruption, move lowsweep 2",
+        "move shadowball 1, move lowsweep 2"
+      ],
+      "reply": "move aquajet 1, move rockslide",
+      "seed": 17,
+      "trialsPerLine": 64,
+      "counts": {
+        "alive": [
+          64,
+          64
+        ],
+        "foeLeftFainted": [
+          0,
+          55
+        ],
+        "foeRightFainted": [
+          0,
+          0
+        ],
+        "bothFoesFainted": [
+          0,
+          0
+        ],
+        "erupted": [
+          51,
+          0
+        ],
+        "fullHpEruption": [
+          2,
+          0
+        ]
+      }
+    },
+    "fork": {
+      "question": "Can both attackers threaten a knockout?",
+      "sha256": "38acd1f5d5cc654cedbec1fdad427cbe5a506744adeaeecd5ec2d5340b6009b8",
+      "leads": [
+        [
+          "Typhlosion-Hisui",
+          "Tsareena"
+        ],
+        [
+          "Basculegion",
+          "Garchomp"
+        ]
+      ],
+      "lines": [
+        "move eruption, move lowsweep 2",
+        "move shadowball 1, move tripleaxel 2"
+      ],
+      "reply": "move aquajet 1, move rockslide",
+      "seed": 17,
+      "trialsPerLine": 64,
+      "counts": {
+        "alive": [
+          64,
+          64
+        ],
+        "foeLeftFainted": [
+          0,
+          55
+        ],
+        "foeRightFainted": [
+          0,
+          39
+        ],
+        "bothFoesFainted": [
+          0,
+          33
+        ],
+        "erupted": [
+          51,
+          0
+        ],
+        "fullHpEruption": [
+          2,
+          0
+        ]
+      }
+    },
+    "shield": {
+      "question": "Can both attackers threaten a knockout?",
+      "sha256": "921f81a51d9ddc69276975deb905b6dba9c44c21b378960b39bfb7cc8ad7e6e6",
+      "leads": [
+        [
+          "Typhlosion-Hisui",
+          "Tsareena"
+        ],
+        [
+          "Basculegion",
+          "Garchomp"
+        ]
+      ],
+      "lines": [
+        "move eruption, move lowsweep 2",
+        "move shadowball 1, move tripleaxel 2"
+      ],
+      "reply": "move protect, move rockslide",
+      "seed": 17,
+      "trialsPerLine": 64,
+      "counts": {
+        "alive": [
+          64,
+          64
+        ],
+        "foeLeftFainted": [
+          0,
+          0
+        ],
+        "foeRightFainted": [
+          0,
+          39
+        ],
+        "bothFoesFainted": [
+          0,
+          0
+        ],
+        "erupted": [
+          51,
+          0
+        ],
+        "fullHpEruption": [
+          2,
+          0
+        ]
+      }
+    },
+    "wave": {
+      "question": "Can both attackers threaten a knockout?",
+      "sha256": "866dcdf3d34ffa0ba3a6d276fd2be075014a259fde474db8ff1687a32b905efc",
+      "leads": [
+        [
+          "Typhlosion-Hisui",
+          "Tsareena"
+        ],
+        [
+          "Basculegion",
+          "Garchomp"
+        ]
+      ],
+      "lines": [
+        "move eruption, move lowsweep 2",
+        "move shadowball 1, move tripleaxel 2"
+      ],
+      "reply": "move wavecrash 1, move rockslide",
+      "seed": 17,
+      "trialsPerLine": 64,
+      "counts": {
+        "alive": [
+          0,
+          52
+        ],
+        "foeLeftFainted": [
+          0,
+          52
+        ],
+        "foeRightFainted": [
+          0,
+          43
+        ],
+        "bothFoesFainted": [
+          0,
+          35
+        ],
+        "erupted": [
+          54,
+          0
+        ],
+        "fullHpEruption": [
+          2,
+          0
+        ]
+      }
+    },
+    "punish": {
+      "question": "Can Typhlosion use Eruption before taking damage?",
+      "sha256": "7f9245ae025d913a59524914537a3e62e16941128ce8978c799887be25ef8ba0",
+      "leads": [
+        [
+          "Typhlosion-Hisui",
+          "Tsareena"
+        ],
+        [
+          "Basculegion",
+          "Garchomp"
+        ]
+      ],
+      "lines": [
+        "move eruption, move lowsweep 2",
+        "move eruption, move zenheadbutt 2"
+      ],
+      "reply": "move wavecrash 1, move rockslide",
+      "seed": 17,
+      "trialsPerLine": 64,
+      "counts": {
+        "alive": [
+          0,
+          0
+        ],
+        "foeLeftFainted": [
+          0,
+          0
+        ],
+        "foeRightFainted": [
+          0,
+          0
+        ],
+        "bothFoesFainted": [
+          0,
+          0
+        ],
+        "erupted": [
+          64,
+          51
+        ],
+        "fullHpEruption": [
+          64,
+          11
+        ]
+      }
+    },
+    "leaf": {
+      "question": "Can Typhlosion use Eruption before taking damage?",
+      "sha256": "90f74726b05efa7402bfa2d49e9c8b961252caab0331a3267a013ee0b7a24248",
+      "leads": [
+        [
+          "Typhlosion-Hisui",
+          "Tsareena"
+        ],
+        [
+          "Basculegion",
+          "Garchomp"
+        ]
+      ],
+      "lines": [
+        "move eruption, move lowsweep 2",
+        "move eruption, move zenheadbutt 2"
+      ],
+      "reply": "move aquajet 1, move rockslide",
+      "seed": 17,
+      "trialsPerLine": 64,
+      "counts": {
+        "alive": [
+          3,
+          8
+        ],
+        "foeLeftFainted": [
+          0,
+          0
+        ],
+        "foeRightFainted": [
+          0,
+          0
+        ],
+        "bothFoesFainted": [
+          0,
+          0
+        ],
+        "erupted": [
+          42,
+          8
+        ],
+        "fullHpEruption": [
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

@@ -5,11 +5,21 @@ import { fileURLToPath } from 'node:url';
 import { cases } from './examples.mjs';
 
 const require = createRequire(import.meta.url);
-export const format = 'gen9championsvgc2026regmc';
-export const revision = 'a833737d8408322c8b1e821dee16af07b1fd9234';
-if (readFileSync(new URL('../.cache/showdown/dist/revision', import.meta.url), 'utf8') !== revision)
-  throw Error('Run npm run prepare:lab to restore the pinned engine.');
-const { Teams, TeamValidator, Battle, Dex, toID } = require('../.cache/showdown/dist/sim/index.js');
+const md = process.env.GG_REGULATION === 'M-D';
+if (!['M-C', 'M-D', undefined].includes(process.env.GG_REGULATION)) throw Error('Use M-C or M-D.');
+export const format = md ? 'gen9championsvgc2026regmd' : 'gen9championsvgc2026regmc';
+export const revision = md
+  ? '7aa073fb2e466ad984fa24619312f87e42543a46'
+  : 'a833737d8408322c8b1e821dee16af07b1fd9234';
+const dist = new URL(
+  md ? '../.cache/regmd/showdown/dist/' : '../.cache/showdown/dist/',
+  import.meta.url,
+);
+if (readFileSync(new URL('revision', dist), 'utf8') !== revision)
+  throw Error('Restore the pinned engine with npm run ' + (md ? 'prepare:md' : 'prepare:lab'));
+const { Teams, TeamValidator, Battle, Dex, toID } = require(
+  fileURLToPath(new URL('sim/index.js', dist)),
+);
 const validator = TeamValidator.get(format);
 const dex = Dex.forFormat(format);
 const check = (ok, message) => {
@@ -49,6 +59,31 @@ function start(teams, orders, seed) {
     b.setPlayer('p' + (k + 1), { name: k ? 'Opponent' : 'Player', team: structuredClone(teams[k]) });
   for (let k = 0; k < 2; k++) choose(b, 'p' + (k + 1), 'team ' + orders[k].join(''));
   return b;
+}
+function seedFor(seed, i) {
+  const hash = createHash('sha256')
+    .update('gg-v1/' + seed + '/' + i)
+    .digest();
+  return [0, 2, 4, 6].map((offset) => hash.readUInt16BE(offset));
+}
+// A single closed-sheet turn. Pre-choice messages reveal e.g. Frisk or Mold Breaker.
+// Never pass the battle object, private opponent request or future log to a bot.
+export function observation(r) {
+  const { extractChannelMessages } = require(fileURLToPath(new URL('sim/battle.js', dist)));
+  const b = start([sheet(r.team), sheet(r.opponent)], [r.us, r.them], seedFor(r.seed, 0));
+  try {
+    return {
+      protocol: 'gg-turn-1',
+      format,
+      turn: 1,
+      request: structuredClone(b.p1.activeRequest),
+      events: extractChannelMessages(b.log.slice(b.log.indexOf('|start')).join('\n'), [1])[1].filter(
+        (line) => line && !/^\|(t:|uhtmlchange)\|/.test(line) && line !== '|',
+      ),
+    };
+  } finally {
+    b.destroy();
+  }
 }
 function describe(set, p) {
   return {
@@ -146,10 +181,7 @@ export function run(r) {
   const branches = [[], []];
   let rosters;
   for (let i = 0; i < r.count; i++) {
-    const hash = createHash('sha256')
-      .update('gg-v1/' + r.seed + '/' + i)
-      .digest();
-    const seed = [0, 2, 4, 6].map((offset) => hash.readUInt16BE(offset));
+    const seed = seedFor(r.seed, i);
     for (let k = 0; k < 2; k++) {
       const b = start(teams, orders, seed.slice());
       try {
@@ -181,6 +213,11 @@ export function run(r) {
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const arg = process.argv[2] || '1';
   const payload = arg === '-' ? JSON.parse(readFileSync(0, 'utf8')) : cases[Number(arg) - 1];
+  if (
+    (payload?.format && payload.format !== format) ||
+    (payload?.revision && payload.revision !== revision)
+  )
+    throw Error('Export format or engine revision differs. Select the matching engine.');
   const task = payload?.input ?? payload;
   if (!task) throw Error('Pick case 1 to 5. Use - for JSON on stdin.');
   console.log(JSON.stringify(run(task)));

@@ -10,6 +10,12 @@ The ambition is a shared reasoning canvas: people and agents build conditional p
 
 [Explore the visual direction](visuals/README.md) · [Research lineage](research/CITATION_TREE.md) · [Current technical walkthrough](workbench/jit/BLOG.md) · [Contribute an idea](CONTRIBUTING.md)
 
+## Community studies
+
+[Try the Typhlosion puzzle, test Delphox, or bring a bot](docs/COMMUNITY.md) · [Inspect 15 Regulation M-D experiments](research/evidence/turns-md.json)
+
+After `npm ci`, run `npm run prepare:md` and `npm run -s studies -- priority`. The M-D command line uses a separate engine from the M-C browser lab. Search project links with `npm run -s bots`.
+
 ## Turn Lab
 
 [Read the two-page paper](site/lab/whitepaper.pdf) · [Inspect the five experiments](harness/examples.mjs)

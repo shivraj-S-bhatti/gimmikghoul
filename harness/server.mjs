@@ -1,8 +1,9 @@
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { extname } from 'node:path';
-import { run, sheet } from './engine.mjs';
+import { format, run, sheet } from './engine.mjs';
 import { providers, ask } from './agents.mjs';
+if (format !== 'gen9championsvgc2026regmc') throw Error('Turn Lab requires M-C. Use npm run studies for M-D.');
 
 const host = '127.0.0.1:4336';
 const mime = {

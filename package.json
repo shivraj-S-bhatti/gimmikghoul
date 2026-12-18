@@ -13,12 +13,17 @@
     "visuals": "python3 -m http.server 4320 --bind 127.0.0.1",
     "prepare:lab": "node scripts/prepare.mjs --engine-only",
     "lab": "node harness/server.mjs",
-    "lab:verify": "node --test harness/*.test.mjs && node harness/snapshots.mjs --check"
+    "lab:verify": "node --test harness/*.test.mjs && node harness/snapshots.mjs --check",
+    "prepare:md": "node scripts/prepare.mjs --regmd",
+    "studies": "GG_REGULATION=M-D node harness/research.mjs",
+    "studies:verify": "GG_REGULATION=M-D node --test harness/research.check.mjs && npm run -s studies -- --check",
+    "bots": "node harness/projects.mjs"
   },
   "dependencies": {
     "esbuild": "0.25.12",
     "redis": "5.9.0",
-    "ts-chacha20": "1.2.0"
+    "ts-chacha20": "1.2.0",
+    "yaml": "2.9.1"
   },
   "description": "Agent-assisted Pokemon team theory exploration with conditional graphs and selected native checks",
   "engines": {

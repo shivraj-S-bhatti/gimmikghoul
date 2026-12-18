@@ -4,15 +4,16 @@ import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import {build} from 'esbuild';
 
-export const revision = 'a833737d8408322c8b1e821dee16af07b1fd9234';
-const root = path.resolve('.cache');
+const md = process.argv.includes('--regmd');
+export const revision = md ? '7aa073fb2e466ad984fa24619312f87e42543a46' : 'a833737d8408322c8b1e821dee16af07b1fd9234';
+const root = path.resolve(md ? '.cache/regmd' : '.cache');
 await fs.mkdir(root, {recursive: true});
 const sources = [
   ['showdown.tar.gz', `https://codeload.github.com/smogon/pokemon-showdown/tar.gz/${revision}`],
   ['usage.json', 'https://www.smogon.com/stats/2026-09/chaos/gen9championsvgc2026regmc-1500.json'],
   ['official-roster.html', 'https://web-view.app.pokemonchampions.jp/battle/pages/events/rs178955680104qaiodg/en/pokemon.html'],
 ];
-const engineOnly = process.argv.includes('--engine-only');
+const engineOnly = md || process.argv.includes('--engine-only');
 if (engineOnly) sources.length = 1;
 const manifest = [];
 for (const [file, url] of sources) {
@@ -28,7 +29,8 @@ for (const [file, url] of sources) {
   manifest.push({file, url, cached, inspectedAt: new Date().toISOString(), bytes: bytes.length,
     sha256: createHash('sha256').update(bytes).digest('hex')});
 }
-if (manifest[0].sha256 !== 'c255b7b1acc707b398a602f1ec071548ae40a9a9528eeac33cfe118fd985f971')
+const expected = md ? '3659423851f7779425098bfcd39833c17100e53b05e2df71a3e1cf267a03b70e' : 'c255b7b1acc707b398a602f1ec071548ae40a9a9528eeac33cfe118fd985f971';
+if (manifest[0].sha256 !== expected)
   throw Error('Unexpected Showdown archive. Check the pinned revision before building.');
 await fs.mkdir(path.join(root, 'showdown'), {recursive: true});
 execFileSync('tar', ['-xzf', path.join(root, 'showdown.tar.gz'), '--strip-components=1', '-C', path.join(root, 'showdown')]);
@@ -46,6 +48,6 @@ entries.push(path.join(base, 'config/formats.ts'));
 await build({entryPoints: entries, outbase: base, outdir: path.join(base, 'dist'),
   platform: 'node', format: 'cjs', target: 'node22', logLevel: 'warning'});
 await fs.mkdir('.artifacts', {recursive: true});
-await fs.writeFile('.cache/showdown/dist/revision', revision);
+await fs.writeFile(path.join(base, 'dist/revision'), revision);
 if (!engineOnly) await fs.writeFile('.artifacts/source-manifest.json', JSON.stringify({revision, sources: manifest}, null, 2));
 console.log(JSON.stringify({revision, filesTranspiled: entries.length, sources: manifest.map(s => ({file:s.file, bytes:s.bytes}))}));
